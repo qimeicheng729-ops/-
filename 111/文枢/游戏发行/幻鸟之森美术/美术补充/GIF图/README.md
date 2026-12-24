@@ -1,0 +1,12 @@
+# GIF图
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [游戏发行](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/README.md) / [幻鸟之森美术](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E5%B9%BB%E9%B8%9F%E4%B9%8B%E6%A3%AE%E7%BE%8E%E6%9C%AF/README.md) / [美术补充](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E5%B9%BB%E9%B8%9F%E4%B9%8B%E6%A3%AE%E7%BE%8E%E6%9C%AF/%E7%BE%8E%E6%9C%AF%E8%A1%A5%E5%85%85/README.md) · 共 5 个文件 · 0 个子目录
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![(1)购买小鸟与种植作物.gif](../../../../../.media/36/3637-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3637.gif)<br>[(1)购买小鸟与种植作物.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3637.gif)<br>GIF 动图 · 960 × 540 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/36/3637.gif) | [![(2)喂食小鸟并使其进化.gif](../../../../../.media/36/3638-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3638.gif)<br>[(2)喂食小鸟并使其进化.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3638.gif)<br>GIF 动图 · 960 × 540 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/36/3638.gif) | [![(3)不同种类的作物效果不同.gif](../../../../../.media/36/3639-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3639.gif)<br>[(3)不同种类的作物效果不同.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3639.gif)<br>GIF 动图 · 960 × 540 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/36/3639.gif) |
+| [![(4)自由安排小鸟站位.gif](../../../../../.media/36/3640-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3640.gif)<br>[(4)自由安排小鸟站位.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3640.gif)<br>GIF 动图 · 960 × 540 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/36/3640.gif) | [![(5)既可以撸熊猫又可以撸鸟.gif](../../../../../.media/36/3641-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3641.gif)<br>[(5)既可以撸熊猫又可以撸鸟.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/36/3641.gif)<br>GIF 动图 · 960 × 540 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/36/3641.gif) |  |

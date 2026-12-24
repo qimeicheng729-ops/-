@@ -1,0 +1,23 @@
+# Press Kit
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [商务物料延展](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/README.md) / [严阵以待素材](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/README.md) · 共 110 个文件 · 4 个子目录
+
+[图片预览](#图片预览) · [子目录](#子目录)
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![CENTER GRAPHIC.png](../../../../.media/07/0789-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0789.webp)<br>[CENTER GRAPHIC.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0789.webp)<br>2831 × 2918 | [![CENTRAL OFFICER.png](../../../../.media/07/0790-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0790.webp)<br>[CENTRAL OFFICER.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0790.webp)<br>1428 × 2219 | [![Group 1015 (1).png](../../../../.media/07/0791-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0791.png)<br>[Group 1015 (1).png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0791.png)<br>549 × 131 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/07/0791.png) |
+| [![HEADER.png](../../../../.media/07/0792-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0792.webp)<br>[HEADER.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0792.webp)<br>1149 × 70 | [![HEADER11.png](../../../../.media/07/0793-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0793.webp)<br>[HEADER11.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0793.webp)<br>1149 × 70 | [![RON LOGO LockUp.png](../../../../.media/07/0794-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0794.webp)<br>[RON LOGO LockUp.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0794.webp)<br>1211 × 876 |
+| [![RON&#95;DLC3&#95;BoilingPoint&#95;Keyart.png](../../../../.media/07/0795-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0795.webp)<br>[RON&#95;DLC3&#95;BoilingPoint&#95;Keyart.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0795.webp)<br>4572 × 2972 | [![图层-1.png](../../../../.media/07/0796-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0796.png)<br>[图层-1.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/07/0796.png)<br>349 × 94 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/07/0796.png) |  |
+
+## 子目录
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![2. Static](../../../../.media/06/0692-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/2.%20Static/README.md)<br>**[2. Static](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/2.%20Static/README.md)**<br>6 个文件 | [![3. Screenshots](../../../../.media/06/0698-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/3.%20Screenshots/README.md)<br>**[3. Screenshots](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/3.%20Screenshots/README.md)**<br>9 个文件 | [![4. promo renders](../../../../.media/07/0748-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/4.%20promo%20renders/README.md)<br>**[4. promo renders](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/4.%20promo%20renders/README.md)**<br>82 个文件 |
+
+• [1. Factsheets](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85%E7%B4%A0%E6%9D%90/Press%20Kit/1.%20Factsheets/README.md) · 5 个文件

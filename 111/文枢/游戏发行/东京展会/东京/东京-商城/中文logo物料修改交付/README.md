@@ -1,0 +1,22 @@
+# 中文logo物料修改交付
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [游戏发行](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/README.md) / [东京展会](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E4%B8%9C%E4%BA%AC%E5%B1%95%E4%BC%9A/README.md) / [东京](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E4%B8%9C%E4%BA%AC%E5%B1%95%E4%BC%9A/%E4%B8%9C%E4%BA%AC/README.md) / [东京-商城](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E4%B8%9C%E4%BA%AC%E5%B1%95%E4%BC%9A/%E4%B8%9C%E4%BA%AC/%E4%B8%9C%E4%BA%AC-%E5%95%86%E5%9F%8E/README.md) · 共 12 个文件 · 0 个子目录
+
+[图片预览](#图片预览) · [源文件与附件](#源文件与附件)
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![600&#42;900.png](../../../../../../.media/34/3416-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3416.webp)<br>[600&#42;900.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3416.webp)<br>600 × 900 | [![TUK&#95;Storepage&#95;Gif&#95;01.gif](../../../../../../.media/34/3417-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3417.gif)<br>[TUK&#95;Storepage&#95;Gif&#95;01.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3417.gif)<br>GIF 动图 · 600 × 130 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3417.gif) | [![TUK&#95;Storepage&#95;Gif&#95;02.gif](../../../../../../.media/34/3418-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3418.gif)<br>[TUK&#95;Storepage&#95;Gif&#95;02.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3418.gif)<br>GIF 动图 · 600 × 130 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3418.gif) |
+| [![TUK&#95;Storepage&#95;Gif&#95;03.gif](../../../../../../.media/34/3419-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3419.gif)<br>[TUK&#95;Storepage&#95;Gif&#95;03.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3419.gif)<br>GIF 动图 · 600 × 130 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3419.gif) | [![主宣传图1232x706.png](../../../../../../.media/34/3420-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3420.webp)<br>[主宣传图1232x706.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3420.webp)<br>1232 × 706 | [![小宣传图462x174.png](../../../../../../.media/34/3421-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3421.png)<br>[小宣传图462x174.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3421.png)<br>462 × 174 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3421.png) |
+| [![小宣传图462x174备份 2.png](../../../../../../.media/34/3422-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3422.png)<br>[小宣传图462x174备份 2.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3422.png)<br>462 × 174 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3422.png) | [![形象图片920x430.png](../../../../../../.media/34/3424-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3424.webp)<br>[形象图片920x430.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3424.webp)<br>920 × 430 | [![画板.png](../../../../../../.media/34/3425-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3425.webp)<br>[画板.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3425.webp)<br>1280 × 720 |
+| [![画板备份.jpg](../../../../../../.media/34/3426-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3426.webp)<br>[画板备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3426.webp)<br>920 × 430 | [![竖向宣传图748x896.png](../../../../../../.media/34/3427-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3427.webp)<br>[竖向宣传图748x896.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/34/3427.webp)<br>748 × 896 |  |
+
+## 源文件与附件
+
+| 文件名 | 原始大小 | 下载 |
+|:---|---:|:---|
+| [归档.zip](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3423.zip) | 1.4 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/34/3423.zip) |

@@ -1,0 +1,30 @@
+# 端午活动
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [商城运营活动](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%9F%8E%E8%BF%90%E8%90%A5%E6%B4%BB%E5%8A%A8/README.md) · 共 57 个文件 · 2 个子目录
+
+[图片预览](#图片预览) · [源文件与附件](#源文件与附件) · [子目录](#子目录)
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![143 &#42;95备份.png](../../../.media/25/2588-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2588.webp)<br>[143 &#42;95备份.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2588.webp)<br>336 × 204 | [![542x542.png](../../../.media/25/2589-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2589.webp)<br>[542x542.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2589.webp)<br>542 × 542 | [![位图 + 位图 蒙版@3x.jpg](../../../.media/25/2590-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2590.jpg)<br>[位图 + 位图 蒙版@3x.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2590.jpg)<br>1125 × 819 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/25/2590.jpg) |
+| [![位图备份 3.png](../../../.media/25/2591-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2591.png)<br>[位图备份 3.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2591.png)<br>339 × 130 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/25/2591.png) | [![位图备份 3@3x.png](../../../.media/25/2592-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2592.webp)<br>[位图备份 3@3x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2592.webp)<br>1017 × 390 | [![位图备份 6.png](../../../.media/25/2593-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2593.png)<br>[位图备份 6.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2593.png)<br>339 × 130 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/25/2593.png) |
+| [![位图备份 6@3x.png](../../../.media/25/2594-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2594.webp)<br>[位图备份 6@3x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2594.webp)<br>1017 × 390 | [![头图@2x.png](../../../.media/26/2612-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2612.webp)<br>[头图@2x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2612.webp)<br>750 × 860 | [![头图@3x.png](../../../.media/26/2613-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2613.webp)<br>[头图@3x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2613.webp)<br>1125 × 1290 |
+| [![开屏效果图1440x3120备份.png](../../../.media/26/2614-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2614.webp)<br>[开屏效果图1440x3120备份.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2614.webp)<br>1440 × 3120 | [![矩形.png](../../../.media/26/2615-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2615.webp)<br>[矩形.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2615.webp)<br>1920 × 630 | [![矩形@2x.jpg](../../../.media/26/2616-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2616.webp)<br>[矩形@2x.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2616.webp)<br>3840 × 1260 |
+| [![矩形@2x.png](../../../.media/26/2617-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2617.webp)<br>[矩形@2x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2617.webp)<br>3840 × 1260 | [![矩形@2x1.jpg](../../../.media/26/2618-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2618.webp)<br>[矩形@2x1.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2618.webp)<br>3840 × 1260 | [![端午活动+资源位.sketch](../../../.media/26/2619-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2619.webp)<br>[端午活动+资源位.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2619.webp)<br>Sketch 预览 |
+| [![钻石.png](../../../.media/26/2642-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2642.webp)<br>[钻石.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2642.webp)<br>1920 × 630 | [![钻石头图@1x.png](../../../.media/26/2643-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2643.webp)<br>[钻石头图@1x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2643.webp)<br>750 × 860 | [![黄金头图@1x.png](../../../.media/26/2644-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2644.webp)<br>[黄金头图@1x.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/26/2644.webp)<br>750 × 860 |
+
+## 源文件与附件
+
+| 文件名 | 原始大小 | 下载 |
+|:---|---:|:---|
+| 端午活动+资源位.sketch | 188.54 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+
+## 子目录
+
+|   |   |
+|:---:|:---:|
+| [![商品](../../../.media/25/2595-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%9F%8E%E8%BF%90%E8%90%A5%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E6%B4%BB%E5%8A%A8/%E5%95%86%E5%93%81/README.md)<br>**[商品](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%9F%8E%E8%BF%90%E8%90%A5%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E6%B4%BB%E5%8A%A8/%E5%95%86%E5%93%81/README.md)**<br>17 个文件 | [![端午资源位](../../../.media/26/2630-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%9F%8E%E8%BF%90%E8%90%A5%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E8%B5%84%E6%BA%90%E4%BD%8D/README.md)<br>**[端午资源位](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%9F%8E%E8%BF%90%E8%90%A5%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E6%B4%BB%E5%8A%A8/%E7%AB%AF%E5%8D%88%E8%B5%84%E6%BA%90%E4%BD%8D/README.md)**<br>22 个文件 |

@@ -1,6 +1,8 @@
 # 热点游戏物料-加价格
 
-[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) · 共 620 个文件 · 57 个子目录
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) · 共 620 个文件 · 57 个子目录
+
+[按原路径查找文件](https://github.com/qimeicheng729-ops/-/blob/main/111/files.csv)
 
 [图片预览](#图片预览) · [源文件与附件](#源文件与附件) · [子目录](#子目录)
 

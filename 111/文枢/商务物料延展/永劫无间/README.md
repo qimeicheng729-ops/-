@@ -1,0 +1,24 @@
+# 永劫无间
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [商务物料延展](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E5%95%86%E5%8A%A1%E7%89%A9%E6%96%99%E5%BB%B6%E5%B1%95/README.md) · 共 17 个文件 · 0 个子目录
+
+[图片预览](#图片预览) · [源文件与附件](#源文件与附件)
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![400×560备份 2.jpg](../../../.media/11/1138-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1138.jpg)<br>[400×560备份 2.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1138.jpg)<br>400 × 560 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1138.jpg) | [![400×560备份.jpg](../../../.media/11/1139-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1139.jpg)<br>[400×560备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1139.jpg)<br>400 × 560 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1139.jpg) | [![600×840首页焦点图备份 22.png](../../../.media/11/1140-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1140.webp)<br>[600×840首页焦点图备份 22.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1140.webp)<br>600 × 840 |
+| [![723&#42;354.png](../../../.media/11/1141-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1141.webp)<br>[723&#42;354.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1141.webp)<br>723 × 354 | [![图层 263.png](../../../.media/11/1142-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1142.webp)<br>[图层 263.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1142.webp)<br>7300 × 5000 | [![大标题.png](../../../.media/11/1143-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1143.webp)<br>[大标题.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1143.webp)<br>2032 × 689 |
+| [![文字.png](../../../.media/11/1144-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1144.webp)<br>[文字.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1144.webp)<br>2960 × 409 | [![永劫无间端游KV.jpg](../../../.media/11/1146-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1146.webp)<br>[永劫无间端游KV.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1146.webp)<br>3168 × 2253 | [![永劫無间&#95;中文简体&#95;透明底.png](../../../.media/11/1148-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1148.png)<br>[永劫無间&#95;中文简体&#95;透明底.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1148.png)<br>586 × 263 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1148.png) |
+| [![永劫無间&#95;中文简体&#95;透明底白 - 副本 拷贝.png](../../../.media/11/1149-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1149.png)<br>[永劫無间&#95;中文简体&#95;透明底白 - 副本 拷贝.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1149.png)<br>569 × 254 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1149.png) | [![矢量智能对象.png](../../../.media/11/1150-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1150.png)<br>[矢量智能对象.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1150.png)<br>594 × 231 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1150.png) | [![组 42.png](../../../.media/11/1151-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1151.webp)<br>[组 42.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1151.webp)<br>3168 × 1766 |
+| [![组 47.png](../../../.media/11/1152-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1152.webp)<br>[组 47.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1152.webp)<br>3168 × 239 | [![组 50.png](../../../.media/11/1153-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1153.webp)<br>[组 50.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1153.webp)<br>3168 × 1766 · [下载原图](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1153.png) | [![背景.png](../../../.media/11/1154-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1154.webp)<br>[背景.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/11/1154.webp)<br>3168 × 1766 · [下载原图](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1154.png) |
+
+## 源文件与附件
+
+| 文件名 | 原始大小 | 下载 |
+|:---|---:|:---|
+| 永劫手横版1920x1080.psd | 88.21 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| 永劫无间端游KV.psd | 622.34 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |

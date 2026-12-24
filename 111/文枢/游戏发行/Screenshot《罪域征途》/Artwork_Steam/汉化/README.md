@@ -1,0 +1,13 @@
+# 汉化
+
+[111](https://github.com/qimeicheng729-ops/-/blob/main/111/README.md) / [文枢](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/README.md) / [游戏发行](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/README.md) / [Screenshot《罪域征途》](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/Screenshot%E3%80%8A%E7%BD%AA%E5%9F%9F%E5%BE%81%E9%80%94%E3%80%8B/README.md) / [Artwork&#95;Steam](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/Screenshot%E3%80%8A%E7%BD%AA%E5%9F%9F%E5%BE%81%E9%80%94%E3%80%8B/Artwork_Steam/README.md) · 共 8 个文件 · 0 个子目录
+
+## 图片预览
+
+点击缩略图或文件名查看大图。尺寸为原图像素，GIF 点开后播放。
+
+|   |   |   |
+|:---:|:---:|:---:|
+| [![1232-706.png](../../../../../.media/28/2832-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2832.webp)<br>[1232-706.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2832.webp)<br>1209 × 693 | [![462-174.png](../../../../../.media/28/2833-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2833.webp)<br>[462-174.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2833.webp)<br>462 × 174 | [![748-896.png](../../../../../.media/28/2834-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2834.webp)<br>[748-896.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2834.webp)<br>1209 × 1448 |
+| [![920X430.png](../../../../../.media/28/2835-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2835.webp)<br>[920X430.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2835.webp)<br>920 × 430 | [![LibraryCapsule.png](../../../../../.media/28/2836-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2836.webp)<br>[LibraryCapsule.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2836.webp)<br>600 × 900 | [![LibraryHeader.jpg](../../../../../.media/28/2837-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2837.webp)<br>[LibraryHeader.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2837.webp)<br>920 × 430 |
+| [![LibraryHeader.png](../../../../../.media/28/2838-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2838.webp)<br>[LibraryHeader.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2838.webp)<br>920 × 430 | [![LibraryLogo.png](../../../../../.media/28/2839-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2839.webp)<br>[LibraryLogo.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/28/2839.webp)<br>1280 × 720 |  |
