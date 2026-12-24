@@ -7,5 +7,5 @@
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
 | [OpenSans-ExtraBold .ttf](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/22/2235.ttf) | 99.68 KiB | [下载 TTF](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/22/2235.ttf) |
-| partner&#95;share&#95;full.psd | 17.07 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| partner&#95;share&#95;square.psd | 14.78 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [partner&#95;share&#95;full.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2236.psd) | 17.07 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2236.psd) |
+| [partner&#95;share&#95;square.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2237.psd) | 14.78 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2237.psd) |

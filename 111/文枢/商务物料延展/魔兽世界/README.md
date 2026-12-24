@@ -21,7 +21,7 @@
 | 2026.04.28--魔兽世界-时光服-玛尔沃鲁斯，污染者碎片.psd | 178.01 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [600×840首页焦点图备份 38.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1350.psd) | 9.38 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1350.psd) |
 | 弹窗.psd | 27.78 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 最新.zip | 14.28 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [最新.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1354.zip) | 14.28 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1354.zip) |
 
 ## 子目录
 

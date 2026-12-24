@@ -24,10 +24,10 @@
 | 374x448.psd | 23.95 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 680&#42;370.psd | 24.47 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 900x350.psd | 26.49 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| CT 1Day to Go Poster.psd | 498.56 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [CT 1Day to Go Poster.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3047.psd) | 498.56 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3047.psd) |
 | CT 7Days to Go Poster (1).psd | 217.32 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | CT 7Days to Go Poster.psd | 218.21 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| CT OutNow 10 &#95; Off Poster.psd | 446.92 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [CT OutNow 10 &#95; Off Poster.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3050.psd) | 446.92 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3050.psd) |
 | [annoucementBanner.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3051.psd) | 3.8 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3051.psd) |
 | [annoucementBanner&#95;BIGFallShowcase01.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3052.psd) | 4.85 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3052.psd) |
 | [annoucementBanner&#95;LvUpKL2025&#95;01.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3053.psd) | 4.27 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3053.psd) |
@@ -41,7 +41,7 @@
 | [annoucementBanner&#95;steamNextFest&#95;02.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3061.psd) | 3.68 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3061.psd) |
 | characterPoster2.psd | 87.2 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [facebook&#95;Banner&#95;BIGfallShowcase2025.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3090.psd) | 11.09 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3090.psd) |
-| facebook&#95;Banner&#95;BIGfallShowcase2025&#95;2.psd | 16.45 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [facebook&#95;Banner&#95;BIGfallShowcase2025&#95;2.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3091.psd) | 16.45 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3091.psd) |
 | [facebook&#95;Banner&#95;square&#95;ChinaJoy2025.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3092.psd) | 6.48 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3092.psd) |
 | facebook&#95;Banner&#95;square&#95;worldTour.psd | 19.05 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 分享海报.psd | 42.58 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |

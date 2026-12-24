@@ -19,7 +19,7 @@
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
 | China Network takeovers - Pre-release + Release-20251020T172307Z-1-002.zip | 30.03 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| EUV&#95;Keyart&#95;Paintover&#95;FINAL-001.psb | 2.68 GiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [EUV&#95;Keyart&#95;Paintover&#95;FINAL-001.psb](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/1125.md) | 2.68 GiB | [下载分卷并合并](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/1125.md) |
 
 ## 子目录
 

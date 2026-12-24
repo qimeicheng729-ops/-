@@ -8,8 +8,8 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| steam capsule&#95;中文logo 2.zip | 306.35 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| steam capsule&#95;中文logo.zip | 305.76 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [steam capsule&#95;中文logo 2.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3683.zip) | 306.35 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3683.zip) |
+| [steam capsule&#95;中文logo.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3684.zip) | 305.76 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3684.zip) |
 
 ## 子目录
 

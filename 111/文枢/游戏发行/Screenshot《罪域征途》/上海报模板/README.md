@@ -16,8 +16,8 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 上海报模板.psb | 440.01 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 上海报模板&#95;副本.psb | 440.01 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [上海报模板.psb](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2985.psb) | 440.01 MiB | [下载 PSB](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2985.psb) |
+| [上海报模板&#95;副本.psb](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2985.psb) | 440.01 MiB | [下载 PSB](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2985.psb) |
 
 ## 子目录
 

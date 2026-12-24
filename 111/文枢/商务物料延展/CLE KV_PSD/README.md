@@ -17,5 +17,5 @@
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
 | [Thumbs.db](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0396.db) | 24 KiB | [下载 DB](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0396.db) |
-| kyoto&#95;Xanadu&#95;Keyvisual&#95;TCSCKR&#95;3840x2160.psd | 440 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [kyoto&#95;Xanadu&#95;Keyvisual&#95;TCSCKR&#95;3840x2160.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0397.psd) | 440 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0397.psd) |
 | [凤凰游戏logo-对外.ai](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0398.ai) | 1.16 MiB | [下载 AI](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0398.ai) |

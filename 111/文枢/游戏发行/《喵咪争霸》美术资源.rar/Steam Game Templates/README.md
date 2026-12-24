@@ -8,7 +8,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| Steam Assets Template.fig | 13.81 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [Steam Assets Template.fig](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3156.fig) | 13.81 MiB | [下载 FIG](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3156.fig) |
 
 ## 子目录
 

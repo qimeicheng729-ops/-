@@ -28,7 +28,7 @@
 | [11.7.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1157.zip) | 4.85 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1157.zip) |
 | 12.18带字版.psd | 18.8 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [20250412-手游东方神秘国风志怪KV加字（修改） .psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1171.psd) | 1003.78 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1171.psd) |
-| 【5月3日启用，之前禁用！！】魔主归来 汴京危急.psd | 757.73 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [【5月3日启用，之前禁用！！】魔主归来 汴京危急.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1177.psd) | 757.73 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1177.psd) |
 | [新视觉.zip](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1184.zip) | 1.45 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/11/1184.zip) |
 
 ## 子目录

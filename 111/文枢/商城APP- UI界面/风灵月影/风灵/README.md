@@ -20,19 +20,19 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 1180&#42;150.psd | 436.22 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [1180&#42;150.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1604.psd) | 436.22 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1604.psd) |
 | [180&#42;100.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1606.psd) | 5.32 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1606.psd) |
 | 1920&#42;1080.psd | 47.45 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 1920&#42;640.psd | 459.67 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [1920&#42;640.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1609.psd) | 459.67 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1609.psd) |
 | [300&#42;150.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1633.psd) | 6.1 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1633.psd) |
-| 320&#42;402.psd | 429.38 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 500&#42;500.psd | 433.66 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [320&#42;402.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1635.psd) | 429.38 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1635.psd) |
+| [500&#42;500.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1655.psd) | 433.66 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1655.psd) |
 | [640&#42;360.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1666.psd) | 10.26 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1666.psd) |
-| 660&#42;220.psd | 429.35 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [660&#42;220.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1668.psd) | 429.35 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1668.psd) |
 | 轮播.psd | 48.31 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 风灵.sketch | 51.59 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 黑悟空.psd | 623.25 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 黑悟空&#95;副本.psd | 623.25 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [黑悟空.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1727.psd) | 623.25 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1727.psd) |
+| [黑悟空&#95;副本.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1727.psd) | 623.25 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1727.psd) |
 
 ## 子目录
 

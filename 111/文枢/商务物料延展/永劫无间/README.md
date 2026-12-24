@@ -21,4 +21,4 @@
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
 | 永劫手横版1920x1080.psd | 88.21 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 永劫无间端游KV.psd | 622.34 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [永劫无间端游KV.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1147.psd) | 622.34 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1147.psd) |

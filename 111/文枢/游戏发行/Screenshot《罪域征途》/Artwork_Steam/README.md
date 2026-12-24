@@ -20,14 +20,14 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 1232&#42;706.psd | 14.89 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [1232&#42;706.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2808.psd) | 14.89 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2808.psd) |
 | 1920&#42;1080.psd | 41.98 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 1920&#42;1080&#95;副本.psd | 43.45 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [460&#42;215.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2814.psd) | 2.97 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2814.psd) |
 | [462&#42;174.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2814.psd) | 2.97 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2814.psd) |
 | [600px&#42;900px.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2816.psd) | 11.17 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2816.psd) |
-| 616x353.psd | 14.89 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 748&#42;896.psd | 12.72 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [616x353.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2808.psd) | 14.89 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2808.psd) |
+| [748&#42;896.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2818.psd) | 12.72 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2818.psd) |
 | [LibraryCapsule.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2823.psd) | 10.41 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2823.psd) |
 | [LibraryHeader.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2825.psd) | 7.41 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2825.psd) |
 

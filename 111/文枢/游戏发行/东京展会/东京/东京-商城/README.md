@@ -18,7 +18,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| TUK Press Kit 2025.zip | 288.77 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [TUK Press Kit 2025.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3374.zip) | 288.77 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-3374.zip) |
 | TUK&#95;Storepage&#95;Gif&#95;01.psd | 42.94 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | TUK&#95;Storepage&#95;Gif&#95;02.psd | 42.58 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | TUK&#95;Storepage&#95;Gif&#95;03.psd | 43.58 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |

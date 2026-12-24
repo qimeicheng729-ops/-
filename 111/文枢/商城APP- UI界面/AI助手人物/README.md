@@ -10,7 +10,7 @@
 
 |   |   |   |
 |:---:|:---:|:---:|
-| [![AI聊天.sketch](../../../.media/14/1408-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1408.webp)<br>[AI聊天.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1408.webp)<br>Sketch 预览 | [![图层 1.png](../../../.media/14/1409-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1409.webp)<br>[图层 1.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1409.webp)<br>1802 × 1317 | [![导出.gif](../../../.media/14/1410-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1410.gif?raw=true)<br>[导出.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1410.gif?raw=true)<br>GIF 动图 · 360 × 429 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/14/1410.gif) |
+| [![AI聊天.sketch](../../../.media/14/1408-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1408.webp)<br>[AI聊天.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1408.webp)<br>[下载 Sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1408.sketch) · 15.65 MiB | [![图层 1.png](../../../.media/14/1409-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1409.webp)<br>[图层 1.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1409.webp)<br>1802 × 1317 | [![导出.gif](../../../.media/14/1410-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1410.gif?raw=true)<br>[导出.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1410.gif?raw=true)<br>GIF 动图 · 360 × 429 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/14/1410.gif) |
 | [![导出1.gif](../../../.media/14/1411-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1411.gif?raw=true)<br>[导出1.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1411.gif?raw=true)<br>GIF 动图 · 212 × 268 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/14/1411.gif) | [![导出2.gif](../../../.media/14/1412-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1412.gif?raw=true)<br>[导出2.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1412.gif?raw=true)<br>GIF 动图 · 212 × 268 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/14/1412.gif) | [![导出&#95;副本.gif](../../../.media/14/1413-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1413.gif?raw=true)<br>[导出&#95;副本.gif](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1413.gif?raw=true)<br>GIF 动图 · 360 × 429 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/14/1413.gif) |
 | [![聊天界面.png](../../../.media/14/1414-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1414.webp)<br>[聊天界面.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/14/1414.webp)<br>750 × 1624 |  |  |
 
@@ -18,7 +18,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| AI聊天.sketch | 15.65 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [AI聊天.sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1408.sketch) | 15.65 MiB | [下载 SKETCH](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1408.sketch) |
 | [聊天界面.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1415.psd) | 7.82 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1415.psd) |
 
 ## 子目录

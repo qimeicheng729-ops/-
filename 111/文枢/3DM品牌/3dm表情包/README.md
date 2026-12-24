@@ -25,7 +25,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 导出 4.zip | 13.5 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [导出 4.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0209.zip) | 13.5 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0209.zip) |
 | [表情包.sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0275.sketch) | 8.72 MiB | [下载 SKETCH](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0275.sketch) |
 
 ## 子目录

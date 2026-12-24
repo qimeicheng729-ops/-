@@ -20,7 +20,7 @@
 | [3dm&#95;01.pdf](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0306.pdf) | 2.47 MiB | [下载 PDF](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0306.pdf) |
 | [3dm&#95;01.sketch](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0307.sketch) | 1.26 MiB | [下载 SKETCH](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0307.sketch) |
 | [3dm&#95;01.svg](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0308.svg) | 1.36 MiB | [下载 SVG](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0308.svg) |
-| 3dm&#95;02.ai | 13.66 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [3dm&#95;02.ai](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0309.ai) | 13.66 MiB | [下载 AI](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0309.ai) |
 | [3dm&#95;02.pdf](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0310.pdf) | 1.96 MiB | [下载 PDF](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0310.pdf) |
 | [3dm&#95;02.sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0311.sketch) | 2.23 MiB | [下载 SKETCH](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0311.sketch) |
 | [3dm&#95;02.svg](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0312.svg) | 2.76 MiB | [下载 SVG](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0312.svg) |

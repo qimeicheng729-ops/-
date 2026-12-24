@@ -11,13 +11,13 @@
 |   |   |   |
 |:---:|:---:|:---:|
 | [![02-600×840.jpg](../../.media/03/0391-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0391.webp)<br>[02-600×840.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0391.webp)<br>600 × 840 | [![03-432×276.jpg](../../.media/03/0392-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0392.jpg)<br>[03-432×276.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0392.jpg)<br>432 × 276 · [原图](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/03/0392.jpg) | [![1296x528备份 22.jpg](../../.media/03/0393-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0393.webp)<br>[1296x528备份 22.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/03/0393.webp)<br>2592 × 1056 |
-| [![商务物料总文件.sketch](../../.media/09/0911-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0911.webp)<br>[商务物料总文件.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0911.webp)<br>Sketch 预览 | [![天下万象x韩庚&#95;经典服KV&#95;1118.png](../../.media/09/0927-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0927.webp)<br>[天下万象x韩庚&#95;经典服KV&#95;1118.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0927.webp)<br>600 × 840 | [![画板.png](../../.media/12/1203-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1203.webp)<br>[画板.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1203.webp)<br>1170 × 300 |
+| [![商务物料总文件.sketch](../../.media/09/0911-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0911.webp)<br>[商务物料总文件.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0911.webp)<br>[下载 Sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/0911.md) · 2.84 GiB | [![天下万象x韩庚&#95;经典服KV&#95;1118.png](../../.media/09/0927-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0927.webp)<br>[天下万象x韩庚&#95;经典服KV&#95;1118.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/09/0927.webp)<br>600 × 840 | [![画板.png](../../.media/12/1203-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1203.webp)<br>[画板.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1203.webp)<br>1170 × 300 |
 
 ## 源文件与附件
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 商务物料总文件.sketch | 2.84 GiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [商务物料总文件.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/0911.md) | 2.84 GiB | [下载分卷并合并](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/0911.md) |
 | [背投素材参考（1920x1080）.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1316.psd) | 4.34 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1316.psd) |
 
 ## 子目录

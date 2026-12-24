@@ -8,4 +8,4 @@
 
 |   |   |
 |:---:|:---:|
-| [![Endless-Ragnarok&#95;KeyArt.png](../../../../../.media/12/1212-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1212.webp)<br>[Endless-Ragnarok&#95;KeyArt.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1212.webp)<br>3840 × 2160 | [![KV小.png](../../../../../.media/12/1213-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1213.webp)<br>[KV小.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1213.webp)<br>1920 × 1080 |
+| [![Endless-Ragnarok&#95;KeyArt.png](../../../../../.media/12/1212-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1212.webp)<br>[Endless-Ragnarok&#95;KeyArt.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1212.webp)<br>3840 × 2160 · [下载原图](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1212.png) | [![KV小.png](../../../../../.media/12/1213-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1213.webp)<br>[KV小.png](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/12/1213.webp)<br>1920 × 1080 |

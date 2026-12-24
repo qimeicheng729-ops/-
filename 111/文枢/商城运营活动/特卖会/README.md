@@ -11,10 +11,10 @@
 |   |   |   |
 |:---:|:---:|:---:|
 | [![1296x528.jpg](../../../.media/25/2541-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2541.webp)<br>[1296x528.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2541.webp)<br>1296 × 528 | [![活动&#95;1302&#42;576备份.jpg](../../../.media/25/2542-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2542.webp)<br>[活动&#95;1302&#42;576备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2542.webp)<br>1302 × 576 | [![游戏库&#95;1436&#42;464备份.jpg](../../../.media/25/2543-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2543.webp)<br>[游戏库&#95;1436&#42;464备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2543.webp)<br>1436 × 464 |
-| [![神秘商店banner.sketch](../../../.media/25/2544-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2544.webp)<br>[神秘商店banner.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2544.webp)<br>Sketch 预览 | [![首页&#95;1077&#42;216备份.jpg](../../../.media/25/2545-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2545.webp)<br>[首页&#95;1077&#42;216备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2545.webp)<br>1077 × 216 |  |
+| [![神秘商店banner.sketch](../../../.media/25/2544-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2544.webp)<br>[神秘商店banner.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2544.webp)<br>[下载 Sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2544.sketch) · 16.51 MiB | [![首页&#95;1077&#42;216备份.jpg](../../../.media/25/2545-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2545.webp)<br>[首页&#95;1077&#42;216备份.jpg](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/25/2545.webp)<br>1077 × 216 |  |
 
 ## 源文件与附件
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 神秘商店banner.sketch | 16.51 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [神秘商店banner.sketch](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2544.sketch) | 16.51 MiB | [下载 SKETCH](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2544.sketch) |

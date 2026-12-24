@@ -26,17 +26,17 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 1080&#42;216.psd | 13.87 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 1302x576.psd | 15.94 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 3DM社区-单机专区焦点图.psb | 13.16 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 3DM社区-首页焦点图.psb | 16.69 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [1080&#42;216.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2793.psd) | 13.87 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2793.psd) |
+| [1302x576.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2796.psd) | 15.94 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2796.psd) |
+| [3DM社区-单机专区焦点图.psb](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2799.psb) | 13.16 MiB | [下载 PSB](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2799.psb) |
+| [3DM社区-首页焦点图.psb](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2801.psb) | 16.69 MiB | [下载 PSB](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2801.psb) |
 | [460&#42;215.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2802.psd) | 7.96 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2802.psd) |
 | [460&#42;215&#95;副本.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2802.psd) | 7.96 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2802.psd) |
-| 616x353.psd | 12.44 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 920X430.psd | 12.44 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [616x353.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2806.psd) | 12.44 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2806.psd) |
+| [920X430.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2806.psd) | 12.44 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2806.psd) |
 | KV 2000&#42;1000.psd | 26.67 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [SSS&#95;Logo&#95;Vector.ai](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/29/2948.ai) | 1.19 MiB | [下载 AI](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/29/2948.ai) |
-| annoucementBanner&#95;180&#95;localMulti.psd | 13.98 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [annoucementBanner&#95;180&#95;localMulti.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2955.psd) | 13.98 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2955.psd) |
 | annoucementBanner&#95;gamecom2025&#95;01.psd | 45.35 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | tex&#95;BG&#95;BlackMarket.psd | 124.7 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | [《罪域征途》联动卡牌.pdf](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2981.pdf) | 9.68 MiB | [下载 PDF](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2981.pdf) |

@@ -19,4 +19,4 @@
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
 | [2026星穹铁道嘉年华.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1051.psd) | 1.2 GiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1051.psd) |
-| 星穹铁道嘉年华尺寸延展 (1).psb | 7.42 GiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [星穹铁道嘉年华尺寸延展 (1).psb](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/1058.md) | 7.42 GiB | [下载分卷并合并](https://github.com/qimeicheng729-ops/-/blob/main/111/parts/1058.md) |

@@ -8,7 +8,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| 宣传KV&#95;1200x628.psd | 399.98 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [宣传KV&#95;1200x628.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1094.psd) | 399.98 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1094.psd) |
 | [宣传KV指南.xlsx](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/10/1095.xlsx) | 1.1 MiB | [下载 XLSX](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/10/1095.xlsx) |
 
 ## 子目录

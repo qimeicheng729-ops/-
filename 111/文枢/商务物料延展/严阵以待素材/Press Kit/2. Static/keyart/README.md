@@ -16,4 +16,4 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| RON&#95;DLC3&#95;BoilingPoint&#95;Keyart.psd | 338.91 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [RON&#95;DLC3&#95;BoilingPoint&#95;Keyart.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0693.psd) | 338.91 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0693.psd) |

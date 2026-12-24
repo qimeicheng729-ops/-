@@ -21,7 +21,7 @@
 | [PROJ&#95;ZETA&#95;LOGO&#95;HORIZ&#95;1C&#95;NEG.psd](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/05/0542.psd) | 897.46 KiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/05/0542.psd) |
 | [ZETA 白中带彩LOGO.rar](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/05/0544.rar) | 86.86 KiB | [下载 RAR](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/05/0544.rar) |
 | [ZETA.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0545.zip) | 5.64 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0545.zip) |
-| Zeta&#95;Press Release Art&#95;CL&#95;250213.psd | 335.39 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [Zeta&#95;Press Release Art&#95;CL&#95;250213.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0555.psd) | 335.39 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-0555.psd) |
 
 ## 子目录
 
