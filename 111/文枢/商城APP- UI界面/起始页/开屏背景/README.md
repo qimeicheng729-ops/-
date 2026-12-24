@@ -17,7 +17,7 @@
 
 | 文件名 | 原始大小 | 下载 |
 |:---|---:|:---|
-| logo.zip | 12.26 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [logo.zip](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1554.zip) | 12.26 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1554.zip) |
 | [归档.zip](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/15/1564.zip) | 1.93 MiB | [下载 ZIP](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/15/1564.zip) |
 
 ## 子目录

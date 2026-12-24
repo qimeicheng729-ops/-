@@ -40,7 +40,7 @@
 | 详情页-红色.psd | 47.78 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 详情页-黄色.psd | 37.91 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 详情页.psd | 37.91 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 详情页&#95;副本.psd | 12.07 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [详情页&#95;副本.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2775.psd) | 12.07 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2775.psd) |
 | [详情页游戏版本说明.psd](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/27/2776.psd) | 1.3 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/27/2776.psd) |
 | [详情页游戏版本说明不带豪华.psd](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/27/2777.psd) | 1.19 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/27/2777.psd) |
 | [详情页风灵月影.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2779.psd) | 2.33 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2779.psd) |
@@ -52,6 +52,6 @@
 
 ## 子目录
 
-• [ps-三大妈最新版-合并](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E4%B8%89%E5%A4%A7%E5%A6%88%E6%9C%80%E6%96%B0%E7%89%88-%E5%90%88%E5%B9%B6/README.md) · 10 个文件  
-• [ps-三大妈红色版](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E4%B8%89%E5%A4%A7%E5%A6%88%E7%BA%A2%E8%89%B2%E7%89%88/README.md) · 10 个文件  
-• [ps-黄色](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E9%BB%84%E8%89%B2/README.md) · 10 个文件
+- [ps-三大妈最新版-合并](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E4%B8%89%E5%A4%A7%E5%A6%88%E6%9C%80%E6%96%B0%E7%89%88-%E5%90%88%E5%B9%B6/README.md) · 10 个文件  
+- [ps-三大妈红色版](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E4%B8%89%E5%A4%A7%E5%A6%88%E7%BA%A2%E8%89%B2%E7%89%88/README.md) · 10 个文件  
+- [ps-黄色](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/ps-%E9%BB%84%E8%89%B2/README.md) · 10 个文件

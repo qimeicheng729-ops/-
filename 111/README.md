@@ -15,6 +15,12 @@
 | [![淘宝店铺主图和详情](.media/27/2722-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/README.md)<br>**[淘宝店铺主图和详情](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B7%98%E5%AE%9D%E5%BA%97%E9%93%BA%E4%B8%BB%E5%9B%BE%E5%92%8C%E8%AF%A6%E6%83%85/README.md)**<br>71 个文件 | [![游戏发行](.media/35/3582-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/README.md)<br>**[游戏发行](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/README.md)**<br>954 个文件 | [![热点游戏物料-加价格](.media/38/3877-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E7%83%AD%E7%82%B9%E6%B8%B8%E6%88%8F%E7%89%A9%E6%96%99-%E5%8A%A0%E4%BB%B7%E6%A0%BC/README.md)<br>**[热点游戏物料-加价格](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E7%83%AD%E7%82%B9%E6%B8%B8%E6%88%8F%E7%89%A9%E6%96%99-%E5%8A%A0%E4%BB%B7%E6%A0%BC/README.md)**<br>620 个文件 |
 
 
+## Sketch 预览
+
+|   |   |
+|:---:|:---:|
+| [![商务物料总文件.sketch](.media/01/0191-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/01/0191.webp)<br>[商务物料总文件.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/01/0191.webp)<br>Sketch 预览 | [![商城详情页面.sketch](.media/01/0192-t.webp)](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/01/0192.webp)<br>[商城详情页面.sketch](https://github.com/qimeicheng729-ops/-/blob/main/111/.media/01/0192.webp)<br>Sketch 预览 |
+
 ## 源文件与附件
 
 | 文件名 | 原始大小 | 下载 |

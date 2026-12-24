@@ -20,7 +20,7 @@
 |:---|---:|:---|
 | [下载图标.ai](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/15/1578.ai) | 1.3 MiB | [下载 AI](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/15/1578.ai) |
 | [风灵月影Logo-导出.psd](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/17/1729.psd) | 1.8 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/raw/refs/heads/main/111/.media/17/1729.psd) |
-| 风灵月影Logo.psd | 11.9 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [风灵月影Logo.psd](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1731.psd) | 11.9 MiB | [下载 PSD](https://github.com/qimeicheng729-ops/-/releases/download/111/file-1731.psd) |
 
 ## 子目录
 

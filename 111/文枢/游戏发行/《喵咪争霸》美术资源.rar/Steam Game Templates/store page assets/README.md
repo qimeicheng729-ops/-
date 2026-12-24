@@ -16,4 +16,4 @@
 
 ## 子目录
 
-• [legacy templates](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E3%80%8A%E5%96%B5%E5%92%AA%E4%BA%89%E9%9C%B8%E3%80%8B%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90.rar/Steam%20Game%20Templates/store%20page%20assets/legacy%20templates/README.md) · 4 个文件
+- [legacy templates](https://github.com/qimeicheng729-ops/-/blob/main/111/%E6%96%87%E6%9E%A2/%E6%B8%B8%E6%88%8F%E5%8F%91%E8%A1%8C/%E3%80%8A%E5%96%B5%E5%92%AA%E4%BA%89%E9%9C%B8%E3%80%8B%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90.rar/Steam%20Game%20Templates/store%20page%20assets/legacy%20templates/README.md) · 4 个文件

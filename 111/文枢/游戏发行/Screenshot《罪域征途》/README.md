@@ -42,7 +42,7 @@
 | [《罪域征途》联动卡牌.pdf](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2981.pdf) | 9.68 MiB | [下载 PDF](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2981.pdf) |
 | 《罪域征途》联动卡牌.psb | 38.97 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 《罪域征途》联动卡牌1232&#42;706.psb | 38.97 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
-| 上海报模板&#95;副本.psb | 12.08 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
+| [上海报模板&#95;副本.psb](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2990.psb) | 12.08 MiB | [下载 PSB](https://github.com/qimeicheng729-ops/-/releases/download/111/file-2990.psb) |
 | 下海报.psd | 27.55 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 参展确认小红书模板图&#95;副本.psd | 24.5 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
 | 开发者AMA-封面主视觉图.psb | 34.38 MiB | [完整归档](https://github.com/qimeicheng729-ops/-/releases/tag/111) |
